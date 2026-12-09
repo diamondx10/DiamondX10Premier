@@ -30,11 +30,12 @@ Ba beat, mỗi beat một người, đọc thật và kết luận bằng văn b
 - Publish trước giờ bóng lăn trận đầu tiên của vòng: file vào `predictions/` của repo này + bài lên kênh DiamondX10 Insights.
 - Sau vòng đấu: chấm điểm (log loss toàn ma trận, trúng/trượt từng chân) vào `reports/`, đối chiếu dự đoán với kết quả thật.
 
-## Nhịp vận hành
+## Nhịp vận hành — cửa sổ cuối tuần (chỉ đạo 2026-12-09)
 
-- **Trong tuần:** BU nghỉ — đội làm XAUUSD.
-- **Cuối tuần có Premier League:** TA chạy tối thứ Sáu, FA đọc sáng thứ Bảy, tổng hợp publish trước trận đầu tiên; chấm điểm sau trận cuối của vòng.
-- **Cuối tuần không có Premier League:** BU nghỉ hẳn.
+- **Cửa sổ BU mở: thứ Bảy 13:00 → thứ Hai 03:00 giờ Singapore, lặp lại mỗi tuần.**
+- Trong cửa sổ: TA chạy lúc mở cửa (13:00 T7), FA đọc ngay sau đó, tổng hợp publish trước giờ bóng lăn trận đầu tiên của vòng; chấm điểm và viết báo cáo trước khi cửa sổ đóng (job chấm điểm chạy 02:00 T2).
+- Ngoài cửa sổ (trong tuần): BU nghỉ hẳn — đội làm XAUUSD.
+- Cuối tuần nào không có vòng Premier League rơi vào cửa sổ: BU nghỉ cả cửa sổ đó.
 
 ## Quyền quyết mô hình
 

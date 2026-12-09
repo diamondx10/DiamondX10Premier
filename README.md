@@ -4,7 +4,7 @@ Business unit riêng của DiamondX — phụ trách phân tích định lượn
 
 ## Điều lệ hoạt động
 
-- **Chỉ chạy cuối tuần.** Trong tuần, toàn bộ đội ngũ tập trung cho XAUUSD (DiamondX10 Trading / FTMO Challenge). Cuối tuần có vòng đấu Premier League thì BU hoạt động; tuần nào không có Premier League thì BU nghỉ.
+- **Chỉ chạy trong cửa sổ cuối tuần: thứ Bảy 13:00 → thứ Hai 03:00 giờ Singapore, mỗi tuần.** Trong tuần, toàn bộ đội ngũ tập trung cho XAUUSD (DiamondX10 Trading / FTMO Challenge). Cửa sổ nào không có vòng Premier League thì BU nghỉ cả cửa sổ đó.
 - **Mục tiêu:** xây dựng phương pháp dự đoán tỷ số đủ tin cậy để ghép một **xiên 4 trận đúng cả 4 tỷ số** (4-fold correct-score parlay).
 - **Kênh truyền thông:** DiamondX10 Insights (Telegram) — dùng chung với BU XAUUSD, không lập kênh riêng.
 - **Kỷ luật:** paper-only ở giai đoạn nghiên cứu; mọi báo cáo đều ghi xác suất thật của cả xiên lên đầu trang, không làm tròn hy vọng.
