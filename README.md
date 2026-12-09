@@ -18,7 +18,7 @@ Business unit riêng của DiamondX — phụ trách phân tích định lượn
 5. **Chọn trận cho xiên:** ưu tiên trận lệch hẳn một phía và tổng bàn kỳ vọng thấp (xác suất tỷ số cao nhất đủ đặc); đối chiếu odds tỷ số của nhà cái cho từng chân.
 6. **Chấm điểm:** log loss trên toàn bộ ma trận tỷ số + tỷ lệ trúng từng chân; theo dõi giấy trước khi tính chuyện khác.
 
-Chi tiết: [docs/method.md](docs/method.md)
+Chi tiết: [docs/method.md](docs/method.md) · Hệ thống TA + FA: [docs/ta-fa-system.md](docs/ta-fa-system.md)
 
 ## Cấu trúc repo
 
